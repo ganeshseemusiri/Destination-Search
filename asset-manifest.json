@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Destination-Search/static/css/main.49ae5ff1.css",
+    "main.js": "/Destination-Search/static/js/main.5dda42d9.js",
+    "static/js/453.2392c6be.chunk.js": "/Destination-Search/static/js/453.2392c6be.chunk.js",
+    "index.html": "/Destination-Search/index.html",
+    "main.49ae5ff1.css.map": "/Destination-Search/static/css/main.49ae5ff1.css.map",
+    "main.5dda42d9.js.map": "/Destination-Search/static/js/main.5dda42d9.js.map",
+    "453.2392c6be.chunk.js.map": "/Destination-Search/static/js/453.2392c6be.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.49ae5ff1.css",
+    "static/js/main.5dda42d9.js"
+  ]
+}
